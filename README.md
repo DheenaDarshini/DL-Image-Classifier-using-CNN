@@ -38,11 +38,6 @@ Display the image.
 
 ## PROGRAM
 
-
-### Name: Sairam K
-
-### Register Number: 212225240132
-
 ```python
 import pandas as pd
 import numpy as np
